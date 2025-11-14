@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build All C Files",
+            "command": "gcc -g src/*.c -o ${workspaceFolder}/bin/rand_seq -lm",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Tarefa para compilar todos os arquivos C do projeto na raiz."
+        }
+    ]
+}

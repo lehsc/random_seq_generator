@@ -1,0 +1,28 @@
+================================================
+=                                              =
+=               Letícia dos Santos             =
+=                 leh35@ufmg.br                =
+=                                              =
+=           Random Sequence Generator          =
+=                                              =
+=  Caption:                                    =
+=     i - # total iteractions                  =
+=     i_seq - # sequence iteractions           =
+=     i_last_it - # last sequence iteractions  =
+=                                              =
+================================================
+
+HIUH_MOUSE/7-117 - Score 33335
+-------------------------------PLTTHVLDTASGLPA-----------QGL------CLRLSRLEAPC-------------------------------------QQWMELRTS---YTNLDGRC---------------PGLLTP--------------------------------------------------------------------------SQIKPGTYKLFF-D-TERYWKE-RG-Q-ES---------------------------------FYP--YVE------VVFT-IT-KET-------QKFHVPL-LLSPWSYTTYRG----------------------------
+Rand Sequence - Score 44594
+-------------------------------RLTTHVLDTARGKPA-----------AGV------RIELYRLDGDG-------------------------------------EQWTLLAEA---VTNADGRC---------------DAPLLE--------------------------------------------------------------------------EEFEAGTYELVF-H-TGDYFRA-QG-V-EL---------------------------------FLD--EVP------IRFG-IA-DPG-------QHYHVPL-LVSPWGYSTYRG----------------------------
+3424632 - i, 9206 - i_seq and 0 - i_last_it
+
+
+TTHY_HUMAN/31-140 - Score 20079
+------------------------------P-LMVKVLDAVRGSPA-----------INV------AVHVFRKAADD--------------------------------------TWEPFASG---KTSESGELHG----------LTTEEE-------------------------------------------------------------------------------FVEGIYKVEI-D-TKSYWKA-LG-I-SP---------------------------------FHE--HAE------VVFT-AN--DSG-----PRRYTIAA-LLSPYSYST---TA--------------------------
+Rand Sequence - Score 40137
+------------------------------M-LTTHVLDTARGKPA-----------AGV------RIELYRLDGDG--------------------------------------QWTLLAEA---VTNADGRCHS----------SHLDAP-------------------------------------------------------------------------------FEAGTYELVF-H-TGDYFRA-QG-V-EL---------------------------------FLD--EVP------IRFG-IA--PGT-----WQHYHVPL-LLSPWGYST---KW--------------------------
+3424632 - i, 9206 - i_seq and 0 - i_last_it
+
+
