@@ -1,3 +1,2 @@
 # Random Sequence Generator
-cd bin
-./rand_seq.out < ../in
+./bin/rand_seq.out < ../in
