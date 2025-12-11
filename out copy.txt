@@ -1,0 +1,21 @@
+================================================
+=                                              =
+=               Letícia dos Santos             =
+=                 leh35@ufmg.br                =
+=                                              =
+=           Random Sequence Generator          =
+=                                              =
+=  Caption:                                    =
+=     i - # total iteractions                  =
+=     i_seq - # sequence iteractions           =
+=     i_last_it - # last sequence iteractions  =
+=                                              =
+================================================
+
+RAND - Score 4018
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Rand Sequence - Score 83877
+------------------------------SRLTTHV-DTAR-RPA-----------AGV------RVELYRLDGDG--------------------------------------QWTLLAEG---VTNA--RCP-L------------DAPL-E-------------------------------------------------------------------------GEEFEAGTYE-VF-H-TGDY-RA-QG-V-ELPE-----------------------------PPFLD--EVP------IR-G-IA-DPG-------Q-Y-VP--LLSP-GY-TYR-----------------------------
+3424632 - i, 9206 - i_seq, 0 - i_last_it
+
+

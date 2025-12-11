@@ -4,64 +4,16 @@
 #include <time.h>
 #include <math.h>
 
+#include "../include/utils.h"
 #include "../include/random_seq_generator.h"
 
-int RandomNumGen() 
-// Generates a random number between 1 and 20
-{
-    return (rand() % 20) + 1;
-}
-
-char num2aa(int n)
-// Converts a number to an aminoacid
-{
-    if(n==1) return ('A');
-    if(n==2) return ('C');
-    if(n==3) return ('D');
-    if(n==4) return ('E');
-    if(n==5) return ('F');
-    if(n==6) return ('G');
-    if(n==7) return ('H');
-    if(n==8) return ('I');
-    if(n==9) return ('K');
-    if(n==10) return ('L');
-    if(n==11) return ('M');
-    if(n==12) return ('N');
-    if(n==13) return ('P');
-    if(n==14) return ('Q');
-    if(n==15) return ('R');
-    if(n==16) return ('S');
-    if(n==17) return ('T');
-    if(n==18) return ('V');
-    if(n==19) return ('W');
-    if(n==20) return ('Y');
-    return('-');
-}
-
-void WriteHeader(FILE* file)
-{
-    fprintf(file,"================================================\n");
-    fprintf(file,"=                                              =\n");
-    fprintf(file,"=               Letícia dos Santos             =\n");
-    fprintf(file,"=                 leh35@ufmg.br                =\n");
-    fprintf(file,"=                                              =\n");
-    fprintf(file,"=           Random Sequence Generator          =\n");
-    fprintf(file,"=                                              =\n");
-    fprintf(file,"=  Caption:                                    =\n");
-    fprintf(file,"=     i - # total iteractions                  =\n");
-    fprintf(file,"=     i_seq - # sequence iteractions           =\n");
-    fprintf(file,"=     i_last_it - # last sequence iteractions  =\n");
-    fprintf(file,"=                                              =\n");
-    fprintf(file,"================================================\n\n");
-}
-
-RandSeq OptimezeSeq(char* seq, int seq_score, Residue* residues, 
+Sequence OptimezeSeq(char* seq, int seq_score, Residue* residues, 
     Anchor** anchors, int qtd_residues, int qtd_anchors, int* i, int* i_last_it, int* i_seq)
 {
     int score_rand_seq, i_noSuccess = 0, delta;
     char aa;
     double T = T_INIT, p, rand_num;  
-    RandSeq new_seq;
+    Sequence new_seq;
 
     new_seq.seq = malloc(sizeof(char)*500);
     strcpy(new_seq.seq, seq);
@@ -73,7 +25,7 @@ RandSeq OptimezeSeq(char* seq, int seq_score, Residue* residues,
 
     //printf("%d %s\n", seq_score, seq);
     
-    while (T > T_MIN)
+    while (T > T_MIN && i_noSuccess < MAXIT)
     {
         if (new_seq.seq[*i_last_it] == '\0')
         {
@@ -115,32 +67,53 @@ RandSeq OptimezeSeq(char* seq, int seq_score, Residue* residues,
     return new_seq;
 }
 
-void RandomSeqGen(const char* seq_file, Residue* residues, 
+Sequence** GenerateSequences(const int num_seq, const int size)
+// Generates a random sequence of size n
+{
+    Sequence** seqs = malloc(num_seq*sizeof(Sequence*));
+
+    for (int i = 0; i < num_seq; i++){
+        seqs[i] = malloc(sizeof(Sequence));
+        seqs[i]->seq = malloc((size+1)*sizeof(char));
+        if (i == 9)
+        {
+            int t = 0;
+        }
+        
+        for (int j = 0; j < size; j++)
+            seqs[i]->seq[j] = num2aa(RandomNumGen());
+        seqs[i]->seq[size] = '\0'; 
+    }
+
+    return seqs;
+}
+
+void RandomSeqGen(Sequence** seqs, const int n, Residue* residues, 
     Anchor** anchors, int qtd_residues, int qtd_anchors)
 {
-    FILE *in_file = fopen(seq_file, "r");
+    clock_t start_time = clock();
     FILE *out_file = fopen("out.txt", "w");
 
-    RandSeq new_seq;
+    Sequence new_seq;
 
     char in_file_line[600], seq_name[50], seq[500];
-    int score, i, i_last_it, i_seq;
+    int i, i_last_it, i_seq;
 
     WriteHeader(out_file);
 
-    while (fgets(in_file_line, 600, in_file))
+    for(int k = 0; k < n; k++)
     {
-        if (sscanf(in_file_line, "%s %s", seq_name, seq))
-        {
-            score = ComputeScore(seq, residues, anchors, qtd_residues, qtd_anchors);
-            new_seq = OptimezeSeq(seq, score, residues, anchors, qtd_residues, qtd_anchors, &i, &i_last_it, &i_seq);
-            
-            fprintf(out_file, "%s - Score %d\n%s\n", seq_name, score, seq);
-            fprintf(out_file, "Rand Sequence - Score %d\n%s\n", new_seq.score, new_seq.seq);
-            fprintf(out_file, "%d - i, %d - i_seq and %d - i_last_it\n\n\n", i, i_seq, i_last_it);
-        }
+        seqs[k]->score = ComputeScore(seqs[k]->seq, residues, anchors, qtd_residues, qtd_anchors);
+        new_seq = OptimezeSeq(seqs[k]->seq, seqs[k]->score, residues, anchors, qtd_residues, qtd_anchors, &i, &i_last_it, &i_seq);
+
+        fprintf(out_file, "Score %d\n%s\n", seqs[k]->score, seqs[k]->seq);
+        fprintf(out_file, "Optimized Sequence - Score %d\n%s\n", new_seq.score, new_seq.seq);
+        fprintf(out_file, "%d - i, %d - i_seq, %d - i_last_it\n\n\n", i, i_seq, i_last_it);
     }
-    
-    fclose(in_file);
+
+    clock_t end_time = clock();
+    double elapsed_ticks = (double)(end_time - start_time);
+    double execution_time_seconds = elapsed_ticks / CLOCKS_PER_SEC;
+    fprintf(out_file,"Execution time: %f seconds\n", execution_time_seconds);
     fclose(out_file);
 }

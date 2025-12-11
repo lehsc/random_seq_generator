@@ -1,3 +1,5 @@
-/home/leh/UFMG/IC2/random_seq_generator/input_files/TTRHIU_1.txt
-/home/leh/UFMG/IC2/random_seq_generator/input_files/TTRHIU_011580.txt
-/home/leh/UFMG/IC2/random_seq_generator/input_files/seqs_TTR_HIU.txt
+0
+input_files/TTRHIU_pargap.txt
+input_files/TTRHIU_011580.txt
+input_files/HIUcov80max80.pfam
+output_files/HIUcov80max80_out

@@ -1,0 +1,84 @@
+================================================
+=                                              =
+=               Letícia dos Santos             =
+=                 leh35@ufmg.br                =
+=                                              =
+=           Random Sequence Generator          =
+=                                              =
+=  Caption:                                    =
+=     i - # total iteractions                  =
+=     i_seq - # sequence iteractions           =
+=     i_last_it - # last sequence iteractions  =
+=                                              =
+================================================
+
+Score 1145
+RQNWQMEGMELVFPIQYWRFTSFREYQIRMLGDWCQIDWTGFMMVVASRQYIGC-KWP
+Optimized Sequence - Score 14584
+------------------------------SPLTTHVLDTAR-R-A------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 266
+QNCCRC-SRFWLWDRIMMELDSCYDH-CPVNFGPHWQEMFGIQEKFMTPPFRHENHIM
+Optimized Sequence - Score 15063
+------------------------------SPL--HVLDTARGKP-------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 691
+GYGTEKGIGTKT-QANTHQFDGRFVWKIDQWIPACQKF-PAGIWWGHPP-RRDITYDC
+Optimized Sequence - Score 11394
+------------------------------SP-TT-V--TAR-RPA------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 8
+HFSCPFCNVISRYQYENRLSEAPVPRCIQFIVKCWWEVK-ECNDRIGDARWFPIYECY
+Optimized Sequence - Score 14585
+------------------------------SPLT-HVLD-ARGK-A------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 810
+LPDTKKSEHT-RQDSEDIMKLK-FMPPIQNG-DIQKSGNYAMQQMGRQPCA-MWEWIS
+Optimized Sequence - Score 15832
+------------------------------S-LTTHVLDTAR-RPA------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 2210
+FYEIWGRLNIRCGSLTI--CMNDMKMGPHNFMLKWFNLQDRICWCLQHHMGT-HEITK
+Optimized Sequence - Score 14871
+------------------------------SPLTTHVLDTARGK--------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 181
+YCYCMGIGMWPAWFIWCHHPNPDTICCMKTTGVQFFTNLEK-FFELCFRITFVT-CV-
+Optimized Sequence - Score 14222
+------------------------------SPLTT--LD-A-GRPA------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 377
+NESFHNSMRNADRHCTMFGNHYTADPT-QNYCPNFWDYIRIGTCNTS-WWMFTFDTTW
+Optimized Sequence - Score 12488
+------------------------------SPLTTHV--TAR-KP-------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 653
+RIKPK-CPSEL-STFMSREMQ-IACCFEVYAKGIYNF-E-APYSGCFASHMGGSGHTK
+Optimized Sequence - Score 12903
+------------------------------SPLTTHV---AR-KPA------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+
+Score 453
+LNFIYLPV-VTATTMPMTQQTGVEMCTRGP-PAEYVPNRLGIMYC-MLQC-KHTLSSG
+Optimized Sequence - Score 13333
+-------------------------------PLTT-VLDTAR-RP-------------
+533948 - i, 9206 - i_seq, 0 - i_last_it
+
+

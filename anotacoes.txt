@@ -1,0 +1,4 @@
+testar para diferentes parâmetros (iterações, temperatura, 
+        tamanho de sequencia, metodo de gerar a sequencia - algoritimo genético, etc)
+gerar a sequencia aleatória do zero, tamnaho da sequencia como parâmetro de entrada
+implementar algoritimo genético
